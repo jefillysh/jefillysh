@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="banner.png" alt="Franklin Rodriguez — Product Engineer shipping with AI agents" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.png" />
+  <img src="banner-dark.png" alt="Franklin Rodriguez — Product Engineer shipping with AI agents" width="100%" />
+</picture>
 
 # Franklin Rodriguez
 
