@@ -21,7 +21,7 @@
 
 ### 🚀 Now
 
-Building **[Fly](https://forms.ly)**, an AI-powered survey and form platform used for field research, phone surveys and online forms. I work across the whole product: frontend, serverless backend, admin tools and the AI features.
+Building **Fly**, an AI-powered survey and form platform used for field research, phone surveys and online forms. I work across the whole product: frontend, serverless backend, admin tools and the AI features.
 
 - **3,170 merged pull requests in 2026** across frontend, backend and admin
 - **18,000+ contributions** since December 2024 (mostly in private repos)
