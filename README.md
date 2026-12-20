@@ -21,7 +21,7 @@
 
 ### 🚀 Now
 
-Building **Fly**, an AI-powered survey and form platform used for field research, phone surveys and online forms. I work across the whole product: frontend, serverless backend, admin tools and the AI features.
+Building an AI-powered survey and form platform used for field research, phone surveys and online forms. I work across the whole product: frontend, serverless backend, admin tools and the AI features.
 
 - **3,170 merged pull requests in 2026** across frontend, backend and admin
 - **18,000+ contributions** since December 2024 (mostly in private repos)
@@ -41,12 +41,12 @@ Building **Fly**, an AI-powered survey and form platform used for field research
 | 💳 **Billing & security** | Stripe checkout, plan limits enforced server-side, a payment field for forms, CloudFront + WAF hardening, security audits |
 | ☁️ **Platform** | Migration from SST to AWS CDK, IPv6 dual-stack API, a 36% lighter initial bundle, CI and E2E pipelines, integrations (Sheets, Notion, Airtable, Zapier) and 6 languages |
 
-### 🗂️ Before and beside Fly
+### 🗂️ Other projects
 
 - **Timeflows** (2025): time tracking for teams, web and desktop · Next.js 15, Supabase, Zustand
 - **Project X** (2025): time tracking with a web app and a native macOS app · Next.js, PostgreSQL, SwiftUI
 - **Evensly** (2024–2025): REST API and Next.js client for a management system
-- **Fly Tickets**: flight search and booking app in Flutter
+- **Tickets App**: flight search and booking app in Flutter
 
 ### 🛠️ How I work: agentic engineering
 
